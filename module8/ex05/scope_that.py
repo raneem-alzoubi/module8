@@ -2,7 +2,7 @@
 def add_one(number):
     return number + 1
 
-number = 9
+number = 42
 print(number)
 
 add_one(number)
